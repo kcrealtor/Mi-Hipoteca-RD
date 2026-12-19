@@ -1,0 +1,168 @@
+{
+  "proyecto": "MI HIPOTECA RD",
+  "fechaVerificacion": "2026-12-19",
+  "metodologia": "Solo fuentes oficiales consultadas el 2026-12-19 mediante WebSearch, WebFetch y curl. Ninguna tasa fue tomada de sitios de terceros.",
+  "tasasVerificadas": [
+    {
+      "entidad": "Banco Popular Dominicano",
+      "moneda": "RD$ (no indicada junto a la tasa; el producto no está rotulado 'en dólares', a diferencia de los hipotecarios en dólares listados aparte)",
+      "tasa": 12.5,
+      "tipoTasa": "Fija",
+      "periodoFijo": "15 años",
+      "fechaVigencia": "No especificada en la página (aparece bajo la etiqueta 'Temporada de Préstamos')",
+      "fechaVerificacion": "2026-12-19",
+      "enlaceOficial": "https://popularenlinea.com/prestamos",
+      "textoFuente": "Tasa desde 12.50% fija a 15 años",
+      "nota": "Tasa 'desde'. El sitio bloquea curl (Incapsula); verificado vía WebFetch el 2026-12-19. No confundir con 'Préstamo Personal con Garantía Hipotecaria' (16.95% fija por 3 años), que no es hipoteca para vivienda."
+    },
+    {
+      "entidad": "Banreservas",
+      "moneda": "No especificada en la fuente (la tabla de préstamos activos no indica moneda)",
+      "tasa": 13.6,
+      "tipoTasa": "No especificado en la fuente (tasa de referencia 'desde')",
+      "periodoFijo": "No especificado en la fuente",
+      "fechaVigencia": "Última modificación: 21 de octubre 2026",
+      "fechaVerificacion": "2026-12-19",
+      "enlaceOficial": "https://cdnebrpeastus.azureedge.net/banreservas/media/kgoh3sfw/tasas-de-referencia_2026-7.pdf",
+      "textoFuente": "Hipotecario — Desde 13.60% (TAE 14.52%)",
+      "nota": "PDF 'Tasas de referencia' enlazado desde la portada oficial de banreservas.com (portada con protección anti-bot para curl; enlace localizado en copia archivada del 27-nov-2026 y PDF descargado directamente del CDN oficial el 2026-12-19). Las tasas de Expohogar 2026 (desde 8%) son de feria y no se incluyen como tasa vigente."
+    },
+    {
+      "entidad": "Scotiabank República Dominicana",
+      "moneda": "RD$",
+      "tasa": 12.15,
+      "tipoTasa": "No especificado en la fuente (tasa de referencia 'desde')",
+      "periodoFijo": "No especificado en la fuente",
+      "fechaVigencia": "Actualizado al mes de julio 2026",
+      "fechaVerificacion": "2026-12-19",
+      "enlaceOficial": "https://do.scotiabank.com/banca-personal/tarifas/tasas-prestamos.html",
+      "textoFuente": "Préstamos Hipotecarios en RD$ desde 12.15%",
+      "nota": "La página indica que son tasas anuales de referencia sujetas a revisión."
+    },
+    {
+      "entidad": "Scotiabank República Dominicana",
+      "moneda": "US$",
+      "tasa": 7.5,
+      "tipoTasa": "No especificado en la fuente (tasa de referencia 'desde')",
+      "periodoFijo": "No especificado en la fuente",
+      "fechaVigencia": "Actualizado al mes de julio 2026",
+      "fechaVerificacion": "2026-12-19",
+      "enlaceOficial": "https://do.scotiabank.com/banca-personal/tarifas/tasas-prestamos.html",
+      "textoFuente": "Préstamos Hipotecarios en US$ desde 7.50%"
+    },
+    {
+      "entidad": "APAP (Asociación Popular de Ahorros y Préstamos)",
+      "moneda": "No especificada en la fuente",
+      "tasa": 12.5,
+      "tipoTasa": "No especificado en la fuente (tasa anualizada 'desde')",
+      "periodoFijo": "No especificado en la fuente",
+      "fechaVigencia": "Tarifario Escala de Tasas Activas y Pasivas vigente 01 de Septiembre 2026 (según la página); el PDF dice 'Fecha de actualización: 01 Septiembre de 2026'",
+      "fechaVerificacion": "2026-12-19",
+      "enlaceOficial": "https://apap.com.do/wp-content/uploads/2019/03/Tarifario-Escala-de-Tasas-Activas-y-Pasivas-vigente-01de-Septiembre-2026.pdf",
+      "paginaIndice": "https://apap.com.do/acerca-apap/tasas-de-interes/",
+      "textoFuente": "Préstamos Hipotecarios — Desde 12.50% (TAE desde 12.97%)"
+    },
+    {
+      "entidad": "Asociación Cibao de Ahorros y Préstamos (ACAP)",
+      "moneda": "No especificada en la fuente",
+      "tasa": 11.9,
+      "tipoTasa": "No especificado en la fuente (tasa indicativa 'desde')",
+      "periodoFijo": "No especificado en la fuente",
+      "fechaVigencia": "ÚLTIMA ACTUALIZACIÓN: 04/12/2026",
+      "fechaVerificacion": "2026-12-19",
+      "enlaceOficial": "https://cibao.com.do/media/fq5e4w3e/tarifario-tasas-de-referencia-04122026.pdf",
+      "paginaIndice": "https://cibao.com.do/banca-personal/proteccion-al-usuario/tarifarios-de-servicios/",
+      "textoFuente": "Préstamos con garantía hipotecaria — Hipotecarios — Desde 11.90% anual",
+      "nota": "Nota del documento: 'Estas condiciones pueden variar de acuerdo a monto y plazo.'"
+    },
+    {
+      "entidad": "Asociación La Nacional de Ahorros y Préstamos (ALNAP)",
+      "moneda": "No especificada en la fuente (montos del anexo en '$')",
+      "tasa": 11.95,
+      "tipoTasa": "Fija",
+      "periodoFijo": "1 año",
+      "fechaVigencia": "Préstamos: 'Última actualización mayo 2026' (archivo PDF modificado 18/09/2026)",
+      "fechaVerificacion": "2026-12-19",
+      "enlaceOficial": "https://asociacionlanacional.com.do/docs/tarifas/tasas-anualizado-productos-sep-16-2026.pdf",
+      "paginaIndice": "https://asociacionlanacional.com.do/tarifas-de-servicios/",
+      "textoFuente": "Hipotecario — Compra, Remodelación y Construcción de vivienda — Tasa Nominal Mín. Fija 1 año: 11.95% (TAE Mín. Fija 1 año 17.37%)",
+      "nota": "INCONSISTENCIA INTERNA: el Anexo I del mismo PDF dice 'Desde 14.95% (Fija por 1 año) hasta 16.75% (Fija por 5 años)' y muestra Tasa Nominal Mín. 11.85% / Máx. 16.75%. Confirmar con la entidad antes de usar."
+    },
+    {
+      "entidad": "Banco Santa Cruz",
+      "moneda": "RD$",
+      "tasa": 12.15,
+      "tipoTasa": "No especificado en la fuente (TIN mínima)",
+      "periodoFijo": "No especificado en la fuente",
+      "fechaVigencia": "Tarifario: Fecha última actualización 30 de Junio de 2026; Fecha de entrada en vigor 31 de Julio de 2026",
+      "fechaVerificacion": "2026-12-19",
+      "enlaceOficial": "https://bsc.com.do/sobre-nosotros/tarifarios-y-tasas/tarifario-de-productos-y-servicios-y-tasas",
+      "documentoDirecto": "PDF 'Tarifario de Productos y Servicios 30072026' alojado en stgpwebsc.blob.core.windows.net (enlazado desde la página índice)",
+      "textoFuente": "TAE representativa Banca Persona — Préstamo Hipotecario RD$ — TIN mínima 12.15% (TAE representativa 15.14%)",
+      "nota": "Documento más reciente que el PDF 'Tasas de referencia 23 abril 2026', que indicaba hipotecarios RD$ desde 12.65% y US$ desde 9.65%."
+    },
+    {
+      "entidad": "Banco Santa Cruz",
+      "moneda": "US$",
+      "tasa": 9.25,
+      "tipoTasa": "No especificado en la fuente (TIN mínima)",
+      "periodoFijo": "No especificado en la fuente",
+      "fechaVigencia": "Tarifario: Fecha última actualización 30 de Junio de 2026; Fecha de entrada en vigor 31 de Julio de 2026",
+      "fechaVerificacion": "2026-12-19",
+      "enlaceOficial": "https://bsc.com.do/sobre-nosotros/tarifarios-y-tasas/tarifario-de-productos-y-servicios-y-tasas",
+      "documentoDirecto": "PDF 'Tarifario de Productos y Servicios 30072026' alojado en stgpwebsc.blob.core.windows.net (enlazado desde la página índice)",
+      "textoFuente": "TAE representativa Banca Persona — Préstamo Hipotecario US$ — TIN mínima 9.25% (TAE representativa 11.96%)"
+    },
+    {
+      "entidad": "Superintendencia de Bancos de la República Dominicana (SB) — SIMBAD",
+      "moneda": "No especificada (serie de la cartera hipotecaria sin desglose por moneda)",
+      "tasa": 11.51,
+      "tipoTasa": "Promedio referencial",
+      "periodoFijo": "N/A - tasa promedio",
+      "fechaVigencia": "Dato mensual de octubre 2026 (último mes disponible en la serie); tablero actualizado 2026-12-01",
+      "fechaVerificacion": "2026-12-19",
+      "enlaceOficial": "https://simbad.sb.gob.do/superset/dashboard/tasas/",
+      "textoFuente": "Tasa activa de la cartera hipotecaria (nuevos créditos) — octubre 2026: 11.5104%",
+      "nota": "Tasa activa promedio ponderada de nuevos créditos hipotecarios del sistema, leída de los datos públicos del tablero SIMBAD 'Tasa activa de los nuevos créditos'. No es una tasa ofrecida por una entidad."
+    },
+    {
+      "entidad": "Banco Central de la República Dominicana (BCRD)",
+      "moneda": "RD$",
+      "tasa": 11.45,
+      "tipoTasa": "Promedio referencial",
+      "periodoFijo": "N/A - tasa promedio",
+      "fechaVigencia": "Dato mensual de noviembre 2026 (último mes de la serie); archivo modificado 18-dic-2026",
+      "fechaVerificacion": "2026-12-19",
+      "enlaceOficial": "https://cdn.bancentral.gov.do/documents/estadisticas/sector-monetario-y-financiero/documents/tasas_activas_mn.xlsx",
+      "paginaIndice": "https://bancentral.gov.do/a/CustomView/2536-sector-monetario-y-financiero",
+      "textoFuente": "Cuadro V.4 Tasas de interés bancarias sobre préstamos en moneda nacional — Actividades inmobiliarias / Vivienda — 2026 Nov: 0.114478",
+      "nota": "El cuadro no rotula explícitamente la columna como 'promedio ponderado' (solo la nota de 'Otros sectores' usa ese término)."
+    },
+    {
+      "entidad": "Banco Central de la República Dominicana (BCRD)",
+      "moneda": "US$",
+      "tasa": 8.64,
+      "tipoTasa": "Promedio referencial",
+      "periodoFijo": "N/A - tasa promedio",
+      "fechaVigencia": "Dato mensual de noviembre 2026 (último mes de la serie)",
+      "fechaVerificacion": "2026-12-19",
+      "enlaceOficial": "https://cdn.bancentral.gov.do/documents/estadisticas/sector-monetario-y-financiero/documents/tasas_activas_me.xlsx",
+      "paginaIndice": "https://bancentral.gov.do/a/CustomView/2536-sector-monetario-y-financiero",
+      "textoFuente": "Cuadro V.5 Tasas de interés bancarias sobre préstamos en moneda extranjera — Actividades inmobiliarias / Vivienda — 2026 Nov: 0.0864"
+    }
+  ],
+  "entidadesSinTasaPublica": [
+    {
+      "entidad": "Banco BHD",
+      "estado": "Sin tasa numérica pública verificable — usar tasa personalizada",
+      "enlacesRevisados": [
+        "https://bhd.com.do/homepage-personal/prestamos/prestamos-hipotecarios",
+        "https://bhd.com.do/homepage-personal/prestamos/prestamos-hipotecarios/hipotecario",
+        "https://bhd.com.do/homepage-personal/otros-servicios/services-and-accounts/68",
+        "https://static.bhd.com.do/C_Tarifario_Banco_BHD_Noviembre_2026_7f57a40da1.pdf"
+      ],
+      "motivo": "Las páginas de hipotecarios describen productos (Hipotecario Fijo, etc.) sin tasa numérica. El modal 'Tasas de referencia' del sitio solo lista préstamos personales (desde 15.27%) y vehículos (desde 13.95%). El tarifario de noviembre 2026 (vigente 12/11/2026) solo trae cargos y comisiones hipotecarias."
+    }
+  ],
+  "advertencia": "Tasas referenciales publicadas por cada entidad; no constituyen oferta ni aprobación. La tasa final depende del perfil, monto, plazo y evaluación de cada entidad."
+}
